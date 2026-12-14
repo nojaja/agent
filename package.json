@@ -7,14 +7,21 @@
     "start": "node agent.js",
     "installService": "winser -i -a",
     "uninstallService": "winser -r -x",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "execa": "^7.1.1",
-    "iconv-lite": "^0.4.24",
-    "socket.io": "^2.2.0",
+    "execa": "^10.2.1",
+    "iconv-lite": "^0.7.3",
+    "socket.io": "^4.8.4",
     "winser": "^1.0.3"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.4"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
   }
 }
